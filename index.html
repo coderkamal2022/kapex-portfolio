@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KApex Tech | كمال عبدالكريم - مطور تطبيقات ومواقع ويب</title>
+  <meta name="description" content="KApex Tech - كمال عبدالكريم: تطوير تطبيقات الموبايل (Android & iOS)، مواقع الويب، والأنظمة المحاسبية والإدارية المتكاملة." />
+  <meta property="og:title" content="KApex Tech | كمال عبدالكريم - مطور تطبيقات ومواقع ويب" />
+  <meta property="og:description" content="نحوّل أفكارك إلى تطبيقات موبايل ومواقع ويب تدير أعمالك وتضاعف مبيعاتك." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%237c3aed'><polygon points='12 2 2 7 12 12 22 7 12 2'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- خلفيات الإضاءة الجرافيكية -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+  <div class="grid-overlay"></div>
+
+  <!-- الشريط العلوي -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="brand">
+        <span class="brand-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">KApex <span class="accent">Tech</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="active" data-i18n="nav_home">الرئيسية</a>
+        <a href="#about" data-i18n="nav_about">البطاقة التعريفية</a>
+        <a href="#services" data-i18n="nav_services">الخدمات</a>
+        <a href="#projects" data-i18n="nav_projects">معرض الأعمال</a>
+        <a href="#process" data-i18n="nav_process">آلية العمل</a>
+        <a href="#quote" data-i18n="nav_quote">اطلب عرض سعر</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- زر تبديل اللغة -->
+        <button class="lang-toggle" id="langToggle" aria-label="تبديل اللغة" title="Switch Language">
+          EN
+        </button>
+
+        <!-- زر تبديل المظهر الليلي / النهاري -->
+        <button class="theme-toggle" id="themeToggle" aria-label="تبديل المظهر" title="تبديل المظهر الليلي / النهاري">
+          <span id="themeIcon">☀️</span>
+        </button>
+
+        <a href="#quote" class="btn btn-primary btn-sm">
+          <span data-i18n="nav_cta">اطلب مشروعك</span>
+          <svg class="dir-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M19 12H5M12 19l-7-7 7-7"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. قسم الواجهة الرئيسية (Hero Section) -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">متاح لاستلام مشاريع التطبيقات والأنظمة الجديدة</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero_title">
+            نحوّل أفكارك إلى <span class="gradient-text">تطبيقات موبايل</span> ومواقع ويب تدير أعمالك وتضاعف مبيعاتك
+          </h1>
+
+          <p class="hero-desc" data-i18n="hero_desc">
+            أصمّم وأطوّر تطبيقات <strong>Android و iOS</strong> ومواقع الويب والأنظمة المحاسبية والإدارية المتكاملة بأداء فائق، واجهات عصرية، وبنية سحابية آمنة.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero_btn_projects">
+              استكشف أعمالي السابقة
+            </a>
+            <a href="#quote" class="btn btn-glass" data-i18n="hero_btn_quote">
+              احصل على عرض سعر
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">+100%</span>
+              <span class="stat-label" data-i18n="stat_1">أداء متجاوب وسريع</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">Android & iOS</span>
+              <span class="stat-label" data-i18n="stat_2">تطبيقات متعددة المنصات</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">Full-Stack</span>
+              <span class="stat-label" data-i18n="stat_3">قواعد بيانات ولوحات تحكم</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- المجسم الجرافيكي التفاعلي -->
+        <div class="hero-visual">
+          <div class="phone-stage">
+            <div class="phone-mockup">
+              <div class="phone-notch"></div>
+              <div class="phone-screen">
+                <div class="app-header">
+                  <div>
+                    <span class="app-sub" data-i18n="phone_sub">منصة تجارية متكاملة</span>
+                    <h4 data-i18n="phone_title">سوق اليمن الذكي</h4>
+                  </div>
+                  <span class="app-badge">Live</span>
+                </div>
+
+                <div class="app-banner">
+                  <div class="banner-text">
+                    <span data-i18n="phone_banner_sub">عروض وتجارة إلكترونية</span>
+                    <strong data-i18n="phone_banner_title">تعدد عملات وواتساب مباشر</strong>
+                  </div>
+                  <div class="banner-circle">🛍️</div>
+                </div>
+
+                <div class="app-cards">
+                  <div class="mini-card">
+                    <div class="mini-icon purple">📱</div>
+                    <div>
+                      <strong>Flutter & Dart</strong>
+                      <span data-i18n="phone_card_1">واجهات سلسة 60fps</span>
+                    </div>
+                  </div>
+                  <div class="mini-card">
+                    <div class="mini-icon cyan">☁️</div>
+                    <div>
+                      <strong>Supabase & Firebase</strong>
+                      <span data-i18n="phone_card_2">سحابة وإشعارات فورية</span>
+                    </div>
+                  </div>
+                  <div class="mini-card">
+                    <div class="mini-icon emerald">🌐</div>
+                    <div>
+                      <strong>Web & Dashboards</strong>
+                      <span data-i18n="phone_card_3">لوحات تحكم ومواقع ويب</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-card card-top">
+              <span class="f-icon">⚡</span>
+              <div>
+                <strong data-i18n="float_1_title">سرعة وأمان</strong>
+                <small data-i18n="float_1_sub">تشفير وحماية البيانات</small>
+              </div>
+            </div>
+
+            <div class="floating-card card-bottom">
+              <span class="f-icon">🎨</span>
+              <div>
+                <strong data-i18n="float_2_title">UI / UX عصري</strong>
+                <small data-i18n="float_2_sub">عربي / English + وضع ليلي</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. قسم البطاقة التعريفية للمطور (Developer ID Card) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="dev-id-card">
+          <div class="dev-photo-wrapper">
+            <div class="photo-ring">
+              <img 
+                src="assets/images/profile.jpg" 
+                alt="كمال عبدالكريم" 
+                class="dev-photo"
+                onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='flex';"
+              />
+              <div id="avatarFallback" class="avatar-fallback" style="display: none;">
+                <span>KA</span>
+              </div>
+            </div>
+            <span class="verified-badge" title="مطور معتمد">✓</span>
+          </div>
+
+          <div class="dev-info">
+            <div class="dev-header-row">
+              <div>
+                <span class="dev-tag" data-i18n="dev_tag">البطاقة التعريفية للمطور</span>
+                <h2 data-i18n="dev_name">كمال عبدالكريم <span class="dev-en">(Kamal Abdulkarim)</span></h2>
+                <p class="dev-role" data-i18n="dev_role">مطور تطبيقات موبايل ومواقع ويب | مؤسس <strong>KApex Tech</strong></p>
+              </div>
+
+              <div class="dev-socials">
+                <!-- الزران الرئيسيان بالنص والأيقونة -->
+                <a href="https://wa.me/967775945408" target="_blank" rel="noopener" class="social-pill whatsapp">
+                  <svg width="17" height="17" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+                  <span data-i18n="dev_wa">واتساب مباشر</span>
+                </a>
+
+                <a href="https://t.me/KApexTechYE" target="_blank" rel="noopener" class="social-pill telegram" style="background: rgba(34, 158, 217, 0.14); color: #29b6f6; border-color: rgba(34, 158, 217, 0.32);">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                  <span data-i18n="dev_tg">تيليجرام</span>
+                </a>
+
+                <!-- بقية المنصات كأيقونات مدمجة أنيقة -->
+                <a href="https://github.com/coderkamal2022" target="_blank" rel="noopener" class="social-pill github" aria-label="GitHub" title="GitHub" style="padding: 8px 11px;">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                </a>
+
+                <a href="https://www.linkedin.com/in/kamal-dalhos-979801299" target="_blank" rel="noopener" class="social-pill linkedin" aria-label="LinkedIn" title="LinkedIn" style="padding: 8px 11px;">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                </a>
+
+                <a href="https://www.instagram.com/ikemo_14" target="_blank" rel="noopener" class="social-pill instagram" aria-label="Instagram" title="Instagram" style="padding: 8px 11px;">
+                  <svg width="17" height="17" viewBox="0 0 448 512" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                </a>
+
+                <a href="https://www.facebook.com/share/1YaV5VYMdY/" target="_blank" rel="noopener" class="social-pill facebook" aria-label="Facebook" title="Facebook" style="padding: 8px 11px;">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <p class="dev-bio" data-i18n="dev_bio">
+              مطور برمجيات متخصص في بناء الحلول الرقمية المتكاملة للشركات والمتاجر والمؤسسات الخدمية. أجمع بين الخلفية المحاسبية والإدارية والخبرة التقنية في بناء تطبيقات <strong>Flutter</strong> ومنصات الويب وقواعد البيانات السحابية، لتقديم أنظمة عملية دقيقة وسهلة الاستخدام تخدم واقع السوق المحلي والعربي.
+            </p>
+
+            <div class="tech-pills">
+              <span>Flutter & Dart</span>
+              <span>Supabase & PostgreSQL</span>
+              <span>Firebase & FCM</span>
+              <span>HTML / CSS / JS</span>
+              <span>PHP & Bootstrap</span>
+              <span>Python</span>
+              <span>UI/UX Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم الخدمات التقنية -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-subtitle" data-i18n="srv_sub">ماذا أقدم لك؟</span>
+          <h2 data-i18n="srv_title">خدمات وحلول برمجية متكاملة</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="s-icon purple">📱</div>
+            <h3 data-i18n="srv_1_t">تطوير تطبيقات الموبايل</h3>
+            <p data-i18n="srv_1_d">بناء تطبيقات متاجر إلكترونية، خدمات، وتوصيل تعمل بكفاءة عالية على Android و iOS مع إشعارات فورية ولوحة تحكم.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="s-icon cyan">🌐</div>
+            <h3 data-i18n="srv_2_t">تصميم وتطوير مواقع الويب</h3>
+            <p data-i18n="srv_2_d">مواقع تعريفية احترافية للشركات، صفحات هبوط تسويقية، ومنصات ويب متجاوبة مع جميع الشاشات ومحركات البحث.</p>
+          </div>
+
+          <div class="service-card">
+            <div class="s-icon emerald">📊</div>
+            <h3 data-i18n="srv_3_t">الأنظمة المحاسبية والإدارية</h3>
+            <p data-i18n="srv_3_d">تطوير أنظمة مخصصة لإدارة الفوترة، التحصيل، المشتركين، والمخزون مع صلاحيات متعددة وتقارير مالية دقيقة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. قسم معرض الأعمال (Featured Projects + Live Modal) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-subtitle" data-i18n="prj_sub">سابقة الأعمال</span>
+          <h2 data-i18n="prj_title">مشاريع وأنظمة تم تطويرها</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- المشروع الأول -->
+          <article class="project-card">
+            <div class="project-preview gradient-1">
+              <img src="assets/images/project-market.png" alt="سوق اليمن الذكي" class="project-cover-img" onerror="this.style.display='none'" />
+            </div>
+            <div class="project-body">
+              <span class="p-type" data-i18n="p1_type">تطبيق تجارة إلكترونية</span>
+              <h3 data-i18n="p1_title">منصة سوق اليمن الذكي (Smart Yemen Market)</h3>
+              <p data-i18n="p1_desc">تطبيق سوق إلكتروني متكامل يربط المتاجر بالعملاء في المحافظات اليمنية، يدعم تعدد العملات (يمني، سعودي، دولار)، لوحات تحكم للتجار والإدارة، إشعارات فورية، وتواصل مباشر عبر واتساب.</p>
+              <div class="p-tags">
+                <span>Flutter</span>
+                <span>Supabase</span>
+                <span>Firebase FCM</span>
+                <span>Multi-Vendor</span>
+              </div>
+              <div class="p-actions" style="flex-wrap: wrap; gap: 8px;">
+                <a href="https://github.com/coderkamal2022/smart-yemen-market/releases/tag/v1.0.0" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="btn_dl_github">
+                  📥 تحميل من GitHub
+                </a>
+                <a href="https://t.me/KApexTechYE" target="_blank" rel="noopener" class="btn btn-glass btn-sm" data-i18n="btn_dl_telegram">
+                  ✈️ تحميل عبر تيليجرام
+                </a>
+                <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="market" data-i18n="btn_details">
+                  تفاصيل المشروع
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- المشروع الثاني -->
+          <article class="project-card">
+            <div class="project-preview gradient-2">
+              <img src="assets/images/project-water.png" alt="نظام حساب فاتورة المياه" class="project-cover-img" onerror="this.style.display='none'" />
+            </div>
+            <div class="project-body">
+              <span class="p-type" data-i18n="p2_type">نظام فوترة ومحاسبة</span>
+              <h3 data-i18n="p2_title">نظام إدارة وحساب فواتير المياه</h3>
+              <p data-i18n="p2_desc">تطبيق ونظام إداري لمشاريع المياه الأهلية والتجارية؛ يتيح تسجيل قراءات العدادات، احتساب الاستهلاك والمتأخرات تلقائياً، إدارة المحصّلين، وإصدار تقارير مالية فورية.</p>
+              <div class="p-tags">
+                <span>Flutter</span>
+                <span>SQLite</span>
+                <span>Reports & PDF</span>
+                <span>Accounting Logic</span>
+              </div>
+              <div class="p-actions" style="flex-wrap: wrap; gap: 8px;">
+                <a href="https://github.com/coderkamal2022/water-billing-system/releases/tag/v1.0.0" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="btn_dl_github">
+                  📥 تحميل من GitHub
+                </a>
+                <a href="https://t.me/KApexTechYE" target="_blank" rel="noopener" class="btn btn-glass btn-sm" data-i18n="btn_dl_telegram">
+                  ✈️ تحميل عبر تيليجرام
+                </a>
+                <button type="button" class="btn btn-glass btn-sm open-modal-btn" data-project="water" data-i18n="btn_details">
+                  تفاصيل المشروع
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- المشروع الثالث -->
+          <article class="project-card">
+            <div class="project-preview gradient-3">
+              <img src="assets/images/websites.png" alt="تطوير مواقع الويب وصفحات الهبوط" class="project-cover-img" onerror="this.style.display='none'" />
+            </div>
+            <div class="project-body">
+              <span class="p-type" data-i18n="p3_type">مواقع ويب وصفحات هبوط</span>
+              <h3 data-i18n="p3_title">تصميم وتطوير مواقع الويب التعريفية والتسويقية</h3>
+              <p data-i18n="p3_desc">بناء مواقع إلكترونية سريعة ومتجاوبة للشركات ورواد الأعمال مع دعم تعدد اللغات (عربي / إنجليزي)، المظهر الليلي والنهاري، ونماذج طلبات تفاعلية مربوطة مباشرة بواتساب.</p>
+              <div class="p-tags">
+                <span>HTML5 / CSS3</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>Responsive UI</span>
+                <span>SEO Ready</span>
+              </div>
+              <div class="p-actions">
+                <button type="button" class="btn btn-primary btn-sm open-modal-btn" data-project="store" data-i18n="btn_details">
+                  تفاصيل المشروع
+                </button>
+                <a href="#quote" class="btn btn-glass btn-sm preset-quote-btn" data-preset="موقع ويب تعريفي / صفحة هبوط" data-i18n="btn_start_site">
+                  ابدأ موقعك
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. قسم آلية العمل (How We Work) -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-subtitle" data-i18n="prc_sub">منهجية واضحة واحترافية</span>
+          <h2 data-i18n="prc_title">كيف ننفذ مشروعك خطوة بخطوة؟</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="prc_1_t">تحليل الفكرة والتسعير</h3>
+            <p data-i18n="prc_1_d">نستمع لمتطلبات مشروعك بدقة، نحدد المزايا الأساسية، ونقدم لك خطة عمل زمنية وعرض سعر واضح.</p>
+          </div>
+
+          <div class="process-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="prc_2_t">تصميم تجربة المستخدم UI/UX</h3>
+            <p data-i18n="prc_2_d">تصميم واجهات عصرية مريحة وسهلة الاستخدام متوافقة مع هوية علامتك التجارية قبل بدء البرمجة.</p>
+          </div>
+
+          <div class="process-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="prc_3_t">البرمجة والربط السحابي</h3>
+            <p data-i18n="prc_3_d">تطوير التطبيق أو الموقع بأحدث التقنيات وربطه بقواعد البيانات، الإشعارات، ولوحة التحكم.</p>
+          </div>
+
+          <div class="process-card">
+            <span class="step-num">04</span>
+            <h3 data-i18n="prc_4_t">الاختبار والتسليم والدعم</h3>
+            <p data-i18n="prc_4_d">فحص شامل للأداء والأمان، تسليم المشروع جاهزاً للإطلاق مع تدريبك على لوحة الإدارة ودعم فني مستمر.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. قسم طلب عرض سعر تفاعلي (Interactive Quote Form) -->
+    <section id="quote" class="section">
+      <div class="container">
+        <div class="quote-wrapper">
+          <div class="quote-info">
+            <span class="section-subtitle" data-i18n="qt_sub">ابدأ مشروعك اليوم</span>
+            <h2 data-i18n="qt_title">اطلب عرض سعر مخصص لمشروعك</h2>
+            <p data-i18n="qt_desc">املأ البيانات السريعة التالية وسيتم تجهيز تفاصيل طلبك وإرسالها مباشرة عبر واتساب للرد عليك في أسرع وقت.</p>
+
+            <ul class="quote-highlights">
+              <li data-i18n="qt_h1">استشارة تقنية مجانية لاختيار الأنسب لميزانيتك.</li>
+              <li data-i18n="qt_h2">التزام تام بمواعيد التسليم وجودة الكود البرمجي.</li>
+              <li data-i18n="qt_h3">دعم فني وتحديثات ما بعد الإطلاق.</li>
+            </ul>
+          </div>
+
+          <form id="quoteForm" class="quote-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName" data-i18n="lbl_name">الاسم أو اسم الجهة *</label>
+                <input type="text" id="clientName" required data-i18n-placeholder="ph_name" placeholder="مثال: صـلاح عبدالكريم / شركة الأمتياز" />
+              </div>
+
+              <div class="form-group">
+                <label for="projectType" data-i18n="lbl_type">نوع المشروع المطلوب *</label>
+                <select id="projectType" required>
+                  <option value="تطبيق تجارة إلكترونية / متجر" data-i18n="opt_t1">تطبيق تجارة إلكترونية / متجر</option>
+                  <option value="تطبيق موبايل مخصص (Android / iOS)" data-i18n="opt_t2">تطبيق موبايل مخصص (Android / iOS)</option>
+                  <option value="نظام محاسبي / فوترة وإدارة" data-i18n="opt_t3">نظام محاسبي / فوترة وإدارة</option>
+                  <option value="موقع ويب تعريفي / صفحة هبوط" data-i18n="opt_t4">موقع ويب تعريفي / صفحة هبوط</option>
+                  <option value="تعديل أو تطوير نظام قائم" data-i18n="opt_t5">تعديل أو تطوير نظام قائم</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="projectPlatform" data-i18n="lbl_platform">المنصات المستهدفة</label>
+                <select id="projectPlatform">
+                  <option value="Android + لوحة تحكم" data-i18n="opt_p1">Android + لوحة تحكم</option>
+                  <option value="Android & iOS + لوحة تحكم" data-i18n="opt_p2">Android & iOS + لوحة تحكم</option>
+                  <option value="موقع ويب متجاوب (Web)" data-i18n="opt_p3">موقع ويب متجاوب (Web)</option>
+                  <option value="نظام متكامل (موبايل + ويب)" data-i18n="opt_p4">نظام متكامل (موبايل + ويب)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projectBudget" data-i18n="lbl_budget">الميزانية التقديرية (اختياري)</label>
+                <select id="projectBudget">
+                  <option value="غير محددة - أحتاج تسعيرة" data-i18n="opt_b1">غير محددة - أحتاج تسعيرة</option>
+                  <option value="أقل من 300$" data-i18n="opt_b2">أقل من 300$</option>
+                  <option value="300$ - 700$">300$ - 700$</option>
+                  <option value="700$ - 1500$">700$ - 1500$</option>
+                  <option value="أكثر من 1500$" data-i18n="opt_b3">أكثر من 1500$</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="projectNotes" data-i18n="lbl_notes">وصف مختصر لفكرة المشروع *</label>
+              <textarea id="projectNotes" rows="3" required data-i18n-placeholder="ph_notes" placeholder="اكتب نبذة بسيطة عن فكرة تطبيقك أو موقعك والميزات التي تهمك..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span data-i18n="btn_send_wa">إرسال الطلب عبر واتساب مباشرة</span>
+              <svg width="19" height="19" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- نافذة معاينة تفاصيل المشروع (Modal) -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeModal" aria-label="إغلاق">✕</button>
+      
+      <div class="modal-header-banner" id="modalBanner">
+        <span class="p-type" id="modalCategory">تصنيف المشروع</span>
+        <h3 id="modalTitle">عنوان المشروع</h3>
+      </div>
+
+      <div class="modal-body">
+        <!-- معرض الصور التفاعلي للشاشات -->
+        <div class="modal-gallery" id="modalGallery">
+          <div class="gallery-stage">
+            <button type="button" class="gallery-nav prev" id="prevSlideBtn" aria-label="الصورة السابقة">❮</button>
+            <img id="modalSlideImg" src="" alt="لقطة شاشة المشروع" class="gallery-img" />
+            <button type="button" class="gallery-nav next" id="nextSlideBtn" aria-label="الصورة التالية">❯</button>
+          </div>
+          <div class="gallery-caption">
+            <strong id="modalSlideTitle">عنوان الشاشة</strong>
+            <p id="modalSlideDesc">وصف مختصر لوظيفة هذه الشاشة.</p>
+          </div>
+          <div class="gallery-dots" id="modalDots"></div>
+        </div>
+
+        <p id="modalDesc" class="modal-desc"></p>
+        <h4 data-i18n="modal_feat_head">أبرز الميزات والحلول التقنية:</h4>
+        <ul id="modalFeatures" class="modal-features"></ul>
+
+        <div class="modal-footer" style="flex-wrap: wrap; gap: 10px;">
+          <a id="modalDemoBtn" href="https://github.com/coderkamal2022/smart-yemen-market/releases/tag/v1.0.0" target="_blank" rel="noopener" class="btn btn-demo">
+            <span id="modalDemoIcon">📥</span>
+            <span id="modalDemoText">صفحة التحميل على GitHub</span>
+          </a>
+
+          <a id="modalDemoBtnLegacy" href="https://t.me/KApexTechYE" target="_blank" rel="noopener" class="btn btn-glass">
+            <span>✈️</span>
+            <span id="modalDemoLegacyText">التحميل عبر قناة تيليجرام</span>
+          </a>
+
+          <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="modal_wa_btn">
+            اطلب مشروعاً مشابهاً عبر واتساب
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- التذييل (Footer) -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong class="brand-text">KApex <span class="accent">Tech</span></strong>
+        <p data-i18n="footer_slogan">حلول برمجية وتطبيقات ذكية تصنع الفارق لأعمالك.</p>
+        <a href="mailto:kamaldalhos2019@gmail.com" class="footer-email">✉️ kamaldalhos2019@gmail.com</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://wa.me/967775945408" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+          <svg width="19" height="19" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+        </a>
+        <a href="https://t.me/KApexTechYE" target="_blank" rel="noopener" aria-label="Telegram" title="Telegram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/ikemo_14" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+          <svg width="18" height="18" viewBox="0 0 448 512" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/kamal-dalhos-979801299" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1YaV5VYMdY/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
+        </a>
+        <a href="https://github.com/coderkamal2022" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-copy" data-i18n="footer_copy">
+        © 2026 كمال عبدالكريم - جميع الحقوق محفوظة.
+      </div>
+    </div>
+  </footer>
+
+  <!-- الأزرار العائمة في زاوية الشاشة -->
+  <div class="floating-actions">
+    <a href="#home" class="float-btn top-btn" id="scrollTopBtn" aria-label="العودة للأعلى" title="العودة للأعلى">↑</a>
+    <a href="https://wa.me/967775945408" target="_blank" rel="noopener" class="float-btn wa-float" aria-label="تواصل واتساب" title="تواصل عبر واتساب">
+      <svg width="24" height="24" viewBox="0 0 448 512" fill="currentColor"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
