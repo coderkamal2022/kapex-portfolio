@@ -4,6 +4,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const translations = {
     ar: {
+      page_title: "KApex Tech | كي ابكس تك - كمال عبدالكريم لتطوير التطبيقات ومواقع الويب في اليمن",
+      page_desc: "KApex Tech (كي ابكس تك) بقيادة المهندس كمال عبدالكريم: تصميم وتطوير تطبيقات الموبايل (Android & iOS)، مواقع الويب، والأنظمة المحاسبية والإدارية ونظام فواتير المياه في اليمن.",
+
       nav_home: "الرئيسية",
       nav_about: "البطاقة التعريفية",
       nav_services: "الخدمات",
@@ -35,7 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       dev_tag: "البطاقة التعريفية للمطور",
       dev_name: 'كمال عبدالكريم <span class="dev-en">(Kamal Abdulkarim)</span>',
-      dev_role: "مطور تطبيقات موبايل ومواقع ويب | مؤسس <strong>KApex Tech</strong>",
+      dev_role: "مطور تطبيقات موبايل ومواقع ويب | مؤسس <strong>KApex Tech (كي ابكس تك)</strong>",
       dev_wa: "واتساب مباشر",
       dev_tg: "تيليجرام",
       dev_bio: 'مطور برمجيات متخصص في بناء الحلول الرقمية المتكاملة للشركات والمتاجر والمؤسسات الخدمية. أجمع بين الخلفية المحاسبية والإدارية والخبرة التقنية في بناء تطبيقات <strong>Flutter</strong> ومنصات الويب وقواعد البيانات السحابية، لتقديم أنظمة عملية دقيقة وسهلة الاستخدام تخدم واقع السوق المحلي والعربي.',
@@ -120,6 +123,9 @@ document.addEventListener("DOMContentLoaded", () => {
       footer_copy: "© 2026 كمال عبدالكريم - جميع الحقوق محفوظة."
     },
     en: {
+      page_title: "KApex Tech | Kamal Abdulkarim - Mobile App & Web Developer",
+      page_desc: "KApex Tech founded by Kamal Abdulkarim: Custom Android & iOS mobile applications, modern websites, and accounting & water billing systems.",
+
       nav_home: "Home",
       nav_about: "About Me",
       nav_services: "Services",
@@ -493,12 +499,16 @@ document.addEventListener("DOMContentLoaded", () => {
     htmlEl.lang = lang;
     htmlEl.dir = lang === "ar" ? "rtl" : "ltr";
 
+    const dict = translations[lang];
+    document.title = dict.page_title;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", dict.page_desc);
+
     const langBtn = document.getElementById("langToggle");
     if (langBtn) {
       langBtn.textContent = lang === "ar" ? "EN" : "عربي";
     }
 
-    const dict = translations[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
       if (dict[key]) {
@@ -722,7 +732,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const message =
         currentLang === "ar"
-          ? `مرحباً مهندس كمال (KApex Tech) 👋\n` +
+          ? `مرحباً مهندس كمال (KApex Tech - كي ابكس تك) 👋\n` +
             `أرغب بطلب عرض سعر لمشروع جديد:\n\n` +
             `• *الاسم / الجهة:* ${name}\n` +
             `• *نوع المشروع:* ${type}\n` +
